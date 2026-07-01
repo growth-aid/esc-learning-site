@@ -1957,3 +1957,18 @@ body.nav-open .h-burger span:nth-child(3) { top: 27px; transform: rotate(-45deg)
   .footer-top { grid-template-columns: 1fr; gap: 40px; padding-bottom: 56px; }
   .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
 }
+
+/* =====================================================
+   PHOTO 上のテキスト可読性オーバーレイ
+   ===================================================== */
+/* 採用バナー（左側にテキスト） */
+.top-recruit .bg.has-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6,19,34,0.90) 0%, rgba(6,19,34,0.74) 45%, rgba(6,19,34,0.52) 100%);
+}
+/* お悩みQ&Aの番号ボックス（番号/アイコンを保つ暗幕） */
+.issue-grid .ph.has-photo::before {
+  background: linear-gradient(135deg, rgba(6,19,34,0.60), rgba(20,57,34,0.40));
+}
